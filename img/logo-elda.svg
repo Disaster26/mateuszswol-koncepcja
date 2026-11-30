@@ -1,0 +1,74 @@
+<svg
+   width="720.59003"
+   height="125"
+   viewBox="0 -25 720.59003 125"
+   fill="none"
+   version="1.1"
+   id="svg10"
+   sodipodi:docname="elda-logo.svg"
+   inkscape:version="1.4 (e7c3feb1, 2024-10-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs10" />
+  <sodipodi:namedview
+     id="namedview10"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="0.34666667"
+     inkscape:cx="360.57692"
+     inkscape:cy="37.5"
+     inkscape:window-width="1440"
+     inkscape:window-height="847"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg10" />
+  <path
+     d="M 10.99,69.4019 V 37.292 h 29.3 v -4.49 H 10.99 V 3.7919501 h 35.1 V 0.00195317 H 0 V 73.192 h 46.09 v -3.7901 z"
+     fill="#000000"
+     id="path1" />
+  <path
+     d="M 108.09,68.702 H 71.0901 V 0.00195317 h -9.99 V 73.192 H 108.09 Z"
+     fill="#000000"
+     id="path2" />
+  <path
+     d="M 172.59,36.6018 C 172.49,3.6118301 149.19,3.6118301 144.4,3.6118301 H 132.1 V 69.4018 h 12.3 c 3.79,-0.01 28.29,-0.11 28.19,-32.8 z m 12.2,0 c 0,38.29 -39.49,36.59 -40.39,36.59 H 121.11 V 0.00183192 H 144.4 C 145.29,0.10183205 184.79,-2.2981699 184.79,36.6018 Z"
+     fill="#000000"
+     id="path3" />
+  <path
+     d="m 224.09,18.802 16.9,36.8 H 207.6 Z m -24.39,54.39 6.2,-13.8 h 36.89 l 6.3,13.8 h 12.1 L 227.6,0.00195317 194.81,73.192 Z"
+     fill="#000000"
+     id="path4" />
+  <path
+     d="m 347.19,53.702 c 0,-15.09 -15.89,-16.49 -18.99,-16.49 h -12.99 v 32.09 h 15.69 c -0.01,-0.01 16.29,-0.41 16.29,-15.6 z M 329.29,3.5019501 H 315.2 V 33.692 h 16.19 c 6,0 13.79,-4.5 13.79,-14.09 C 345.19,9.3019601 338.49,3.5019501 329.29,3.5019501 Z m 30,50.7000499 c 0,4.1 -3,18.99 -28.39,18.99 H 304.21 V 0.00195317 h 26.69 c 22.49,0 25.19,15.89004683 25.19,19.09004683 0,10.1 -6.7,14.69 -12.7,16.8 7.2,1.71 15.9,6.21 15.9,18.31 z"
+     fill="#000000"
+     id="path5" />
+  <path
+     d="M 388.29,69.4019 V 37.292 h 29.3 v -4.49 h -29.3 V 3.7919501 h 35.1 V 0.00195317 H 377.3 V 73.192 h 46.09 v -3.7901 z"
+     fill="#000000"
+     id="path6" />
+  <path
+     d="m 463.69,18.802 16.9,36.8 H 447.2 Z m -24.39,54.39 6.2,-13.8 h 36.89 l 6.3,13.8 h 12.1 L 467.2,0.00195317 434.41,73.192 Z"
+     fill="#000000"
+     id="path7" />
+  <path
+     d="M 569.89,0.00195317 H 565.4 V 49.602 c 0,18.4 -17.2,20.7 -23.01,20.7 0,0 -18.61,1.3 -18.61,-20.7 V 0.00195317 H 512.79 V 49.602 c 0,26.49 28.59,25.09 28.59,25.09 27.7,0 28.49,-20.59 28.49,-25.09 V 0.00195317 Z"
+     fill="#000000"
+     id="path8" />
+  <path
+     d="M 642.39,0.00195317 H 582.9 V 4.4919501 h 24.3 V 73.192 h 10.99 V 4.4919501 h 24.2 z"
+     fill="#000000"
+     id="path9" />
+  <path
+     d="M 715.19,0.00195317 691.99,36.502 667.7,0.00195317 H 654.4 L 683.1,42.902 v 30.29 h 10.99 v -31.59 l 26.5,-41.60004683 z"
+     fill="#000000"
+     id="path10" />
+</svg>
